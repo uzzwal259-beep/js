@@ -1,0 +1,152 @@
+// 1.
+let number = -5;
+
+if (number > 0) {
+  console.log("The number is positive.");
+} else if (number < 0) {
+  console.log("The number is negative.");
+} else {
+  console.log("The number is zero.");
+}
+
+// 2.
+let age = 20;
+
+if (age >= 18) {
+  console.log("You are eligible to vote.");
+} else {
+  console.log("You are not eligible to vote.");
+}
+
+// 3.
+let dayNumber = 5;
+
+switch (dayNumber) {
+  case 1:
+    console.log("Sunday");
+    break;
+  case 2:
+    console.log("Monday");
+    break;
+  case 3:
+    console.log("Tuesday");
+    break;
+  case 4:
+    console.log("Wednesday");
+    break;
+  case 5:
+    console.log("Thursday");
+    break;
+  case 6:
+    console.log("Friday");
+    break;
+  case 7:
+    console.log("Saturday");
+    break;
+  default:
+    console.log("Invalid day number");
+}
+
+// 4.
+let text = "Hello World";
+
+if (text.length > 10) {
+  console.log("The string is longer than 10 characters.");
+} else {
+  console.log("The string is 10 characters or less.");
+}
+
+// 5.
+let score = 78;
+let grade;
+
+if (score >= 90) {
+  grade = "A";
+} else if (score >= 80) {
+  grade = "B";
+} else if (score >= 70) {
+  grade = "C";
+} else if (score >= 60) {
+  grade = "D";
+} else {
+  grade = "F";
+}
+
+console.log("Grade:", grade);
+
+// 6.
+let month = 2;
+
+switch (month) {
+  case 1:
+  case 3:
+  case 5:
+  case 7:
+  case 8:
+  case 10:
+  case 12:
+    console.log("31 days");
+    break;
+  case 4:
+  case 6:
+  case 9:
+  case 11:
+    console.log("30 days");
+    break;
+  case 2:
+    console.log("28 days");
+    break;
+  default:
+    console.log("Invalid month");
+}
+
+// 7.
+let year = 2024;
+
+if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+  console.log("Leap year");
+} else {
+  console.log("Not a leap year");
+}
+
+// 8.
+let data = [1, 2, 3];
+
+if (Array.isArray(data)) {
+  console.log("It is an array.");
+} else {
+  console.log("It is not an array.");
+}
+
+//9.
+let amount = 120;
+let discount;
+
+switch (true) {
+  case amount < 100:
+    discount = amount * 0.05;
+    break;
+  default:
+    discount = amount * 0.10;
+}
+
+console.log("Discount:", discount);
+
+//10.
+let value = null;
+
+if (typeof value === "string") {
+  console.log("string");
+} else if (typeof value === "number") {
+  console.log("number");
+} else if (typeof value === "boolean") {
+  console.log("boolean");
+} else if (typeof value === "undefined") {
+  console.log("undefined");
+} else if (value === null) {
+  console.log("null");
+} else if (typeof value === "object") {
+  console.log("object");
+} else {
+  console.log("unknown");
+}
